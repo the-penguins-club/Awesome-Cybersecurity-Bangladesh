@@ -27,7 +27,7 @@ A community-built guide to cybersecurity clubs, study programs, events, communit
 - [Jobs and opportunities](#-jobs-and-opportunities)
 - [Companies and security organizations](#-companies-and-security-organizations)
 - [Contribute](#-contribute)
-- [License](#license)
+- [License](#-license)
 
 ## 🧰 Learning resources and tools
 
@@ -141,7 +141,7 @@ Explore career pages and official portals for cybersecurity jobs, internships, f
 
 *Check each official source for current openings, eligibility, and deadlines. Please [open an issue](https://github.com/The-Penguins-Club/Awesome-Cybersecurity-Bangladesh/issues) to suggest another career page or opportunity portal.*
 
-## 🛡️ Companies and security organizations
+## 🔐 Companies and security organizations
 
 Explore organizations working in cybersecurity in Bangladesh. Listings are for discovery and do not imply endorsement.
 
